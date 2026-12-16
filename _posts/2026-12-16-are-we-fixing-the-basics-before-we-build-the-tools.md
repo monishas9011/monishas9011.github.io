@@ -5,7 +5,11 @@ date: 2026-12-16
 categories: [thoughts]
 tags: [technical-writing, automation, ai, documentation, findability]
 author_profile: true
+header:
+  teaser: /assets/images/blog10-header.png
 ---
+
+<img src="/assets/images/blog10-header.png" alt="Illustration: a busy automation and AI tooling machine sits on a cracked foundation labelled The Basics, with missing steps, broken search, out-of-date info, walls of text, and inconsistent labels. It pours out a pile of docs while a confused reader can't find a missing step." style="width: 75%; display: block; margin: 0 auto 1.5em auto;">
 
 Technical writers are building more tools than ever. Agents that draft docs from tickets. Scripts that audit a help center. Pipelines that feed dashboards. Checkers that crawl every page on a site.
 
